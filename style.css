@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    overflow: hidden;
+    color: #fff;
+}
+
+#card-container {
+    background: rgba(255, 255, 255, 0.2); 
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 0 50px rgba(255, 255, 255, 0.6); 
+    max-width: 90%;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.5s;
+}
+
+h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 2.5em;
+    margin-bottom: 0.3em;
+    color: #ffeb3b; 
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    animation: none; 
+}
+
+#timer {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 20px 0;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 5px;
+    color: #ffeb3b; 
+    letter-spacing: 2px;
+}
+
+#cakeImage {
+    transition: transform 0.3s;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.1);
+}
+#cakeImage:hover {
+    transform: scale(1.1);
+}
+
+.confetti-container div {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: #ffeb3b;
+    border-radius: 50%;
+    opacity: 0.8;
+    animation: fall linear infinite;
+    z-index: 100;
+}
+@keyframes fall {
+    0% { transform: translateY(-10px) rotate(0deg); }
+    100% { transform: translateY(100vh) rotate(360deg); }
+}
+
+/* ---- Flip Card Styling ---- */
+
+#flipCard {
+    /* Set fixed size to prevent jumpiness */
+    width: 450px;
+    height: 600px; 
+    background-color: #f7f7f7;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+    overflow: hidden; 
+    position: relative;
+    color: #2c3e50;
+    font-family: 'Poppins', sans-serif;
+    display: flex; 
+    flex-direction: column;
+}
+
+.card-pages {
+    /* Transition speed for smooth flip */
+    transition: transform 0.5s ease-in-out;
+    width: 400%; 
+    flex-grow: 1; 
+    display: flex;
+}
+
+.card-page {
+    /* Guarantees correct width calculation */
+    flex-basis: 25%; 
+    min-width: 25%;
+    max-width: 25%;
+    flex-shrink: 0; 
+    
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #fff;
+    overflow-y: auto; 
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 5px solid #ff6f91;
+}
+
+.page-title {
+    color: #ff6f91;
+    font-family: 'Pacifico', cursive;
+    margin-bottom: 20px;
+}
+
+.details p {
+    margin: 5px 0;
+    font-size: 0.9em;
+}
+
+.main-text {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.shayari {
+    font-style: italic;
+    margin: 20px 0;
+    padding: 10px;
+    border-left: 5px solid #ff6f91;
+    text-align: left;
+    width: 100%;
+}
+
+.creator-name {
+    position: relative; 
+    margin-top: auto; 
+    font-size: 0.8em;
+    color: #999;
+    align-self: flex-end; 
+}
+
+.card-navigation {
+    width: 100%;
+    padding: 10px 0; 
+    display: flex;
+    justify-content: space-between;
+    background-color: #f0f0f0;
+    box-sizing: border-box;
+}
+
+.card-navigation button {
+    padding: 8px 15px;
+    margin: 0 15px;
+    border: none;
+    background-color: #ff6f91;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}

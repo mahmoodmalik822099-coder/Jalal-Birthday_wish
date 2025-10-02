@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Jalal!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="confetti-container"></div>
+    <div id="introScreen">
+        <div id="card-container"> 
+            
+            <h1 id="mainWish"> Countdown to Fun! </h1>
+            <p id="subWish">Get ready for 12:00 Am, Jalal Bhai!</p>
+            
+            <div id="timer">
+                <span id="days">00</span> Days | 
+                <span id="hours">00</span> Hours | 
+                <span id="minutes">00</span> Mins | 
+                <span id="seconds">00</span> Secs
+            </div>
+
+            <div id="postCountdown" style="display:none;">
+                <img id="cakeImage" src="cake.png" alt="Birthday Cake" style="width: 200px; margin-top: 30px; cursor: pointer;">
+                <p style="margin-top: 10px; font-size: 1.2em;">Click the cake to see the magic!</p>
+                <button id="wishButton" style="display:none;">Open Your Wish Card</button>
+            </div>
+        </div>
+    </div>
+    
+    <div id="flipCard" style="display:none;">
+        <div class="card-pages">
+            <div class="card-page" data-page="1">
+                <h2 class="page-title">The Birthday Boy!</h2>
+                <img src="jalal.jpg" alt="Jalal's Photo" class="profile-pic"> 
+                <div class="details">
+                    <p><strong>Name:</strong> JALAL</p>
+                    <p><strong>Nickname:</strong> Gonu Bojha</p>
+                    <p><strong>Best Quality:</strong> A True Friend</p>
+                    <p><strong>Birthday:</strong> Fourth</p>
+                </div>
+            </div>
+
+            <div class="card-page" data-page="2">
+                <h2 class="page-title">Heartfelt Wishes!</h2>
+                <p class="main-text">Jalal Bhai, aapki dosti mere liye bahut khaas hai. Janamdin ki bahut bahut shubhkamnayein!</p>
+                <p class="main-text">Main dua karta hoon ki aapki aane wali zindagi khushiyon se bhari ho, aap har maqam haasil karein, aur aapka har din ek naya jashn ho!</p>
+                <p class="main-text" style="font-weight: bold; margin-top: 30px;">May you have a year full of success and great health!</p>
+            </div>
+
+            <div class="card-page" data-page="3">
+                <h2 class="page-title">Dil Se Dua aur Shayari</h2>
+                <blockquote class="shayari">"???????? ?? ?????? ?? ????, ??? ??????? ? ??? ?????. ???? ??? ?????? ?? ??? ????, ????? ?????? ?? ???? ??????!"</blockquote>
+                <blockquote class="shayari">"?? ??? ???? ??, ?? ??? ?? ??????? ???, ?? ??? ??????? ??, ??? ???? ??? ??. ??????? ??????!"</blockquote>
+            </div>
+
+            <div class="card-page" data-page="4">
+                <h2 class="page-title">Thanks For Reading!</h2>
+                <p class="main-text">Aapki dosti zindabaad rahe, Jalal Bhai. Khush raho!</p>
+                <p class="main-text">Ek baar phir, **Happy Birthday**!</p>
+                <p class="creator-name" style="margin-top: 40px;">Created by: Mahmood</p>
+            </div>
+        </div>
+        <div class="card-navigation">
+            <button id="prevBtn" style="display:none;">&#9664; Prev</button>
+            <button id="nextBtn">Next &#9654;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
